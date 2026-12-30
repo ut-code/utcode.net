@@ -1,7 +1,7 @@
 import type { Banner } from "+/schema.ts";
 
 const banner: Banner = {
-  shown: true,
+  shown: false,
   kind: "notify",
   long: "秋新歓を行っています",
   short: "秋新歓を行っています",
